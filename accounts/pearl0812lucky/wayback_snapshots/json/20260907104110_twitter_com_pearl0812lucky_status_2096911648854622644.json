@@ -1,0 +1,220 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1991711672684421121",
+    "conversation_id": "2096833478742651011",
+    "created_at": "2026-09-07T10:41:10.000Z",
+    "display_text_range": [
+      10,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-07T11:41:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2096911648854622644"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1823338518053376000",
+          "start": 0,
+          "username": "XYTX0815"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2096911648854622644",
+    "in_reply_to_user_id": "1823338518053376000",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2096892720963104801",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XYTX0815 别让高机建燃油毁了我的旅游梦！！！！！！！！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1991711672684421121",
+        "conversation_id": "2096833478742651011",
+        "created_at": "2026-09-07T10:41:10.000Z",
+        "display_text_range": [
+          10,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-07T11:41:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2096911648854622644"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1823338518053376000",
+              "start": 0,
+              "username": "XYTX0815"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2096911648854622644",
+        "in_reply_to_user_id": "1823338518053376000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096892720963104801",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XYTX0815 别让高机建燃油毁了我的旅游梦！！！！！！！！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1823338518053376000",
+        "conversation_id": "2096833478742651011",
+        "created_at": "2026-09-07T09:25:57.000Z",
+        "display_text_range": [
+          16,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-07T10:25:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2096892720963104801"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1991711672684421121",
+              "start": 0,
+              "username": "pearl0812lucky"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2096892720963104801",
+        "in_reply_to_user_id": "1991711672684421121",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 211,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096833478742651011",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pearl0812lucky 别让高机建燃油毁了我的旅游梦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-21T03:34:11.000Z",
+        "description": "日记本撕下来的废纸存放地",
+        "id": "1991711672684421121",
+        "is_identity_verified": false,
+        "location": "欢迎打开我的文案收藏夹 （转载自微博、抖音、视频号、公众号）",
+        "most_recent_tweet_id": "2096911648854622644",
+        "name": "orange cat",
+        "pinned_tweet_id": "2009431887333486776",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991711672684421121/1778806929",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054568108795559936/kmrmtQc0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13214,
+          "following_count": 83,
+          "like_count": 9369,
+          "listed_count": 12,
+          "media_count": 203,
+          "tweet_count": 2301
+        },
+        "url": "",
+        "username": "pearl0812lucky",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-13T12:39:34.000Z",
+        "description": "🍵要记得喝水!🎊恭喜你在这里找到羊毛酱🧩\n📢这里不会出现任何🔞大家放心(转推可能会有)😈\n🐧支持到403186225扩扩📬也可以来1043939672一起当大厨哦😘\n⚠️没有里推 不要给我造黄桃谢谢⚠️",
+        "id": "1823338518053376000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2096893561103110216",
+        "name": "羊毛酱Uru",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1823338518053376000/1773541832",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047335919825334272/ou4hIi2b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 188,
+          "following_count": 61,
+          "like_count": 68,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 108
+        },
+        "url": "",
+        "username": "XYTX0815",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2097606824451264512"
+      ]
+    },
+    "author_id": "1991711672684421121",
+    "conversation_id": "2097606853425516731",
+    "created_at": "2026-09-09T08:43:40.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-09T09:43:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2097606853425516731"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 13,
+          "start": 6,
+          "tag": "天使与你同在"
+        },
+        {
+          "end": 21,
+          "start": 14,
+          "tag": "恋爱心理分析"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/X22wZRU2Q0",
+          "end": 45,
+          "expanded_url": "https://x.com/pearl0812lucky/status/2097606853425516731/photo/1",
+          "media_key": "3_2097606824451264512",
+          "start": 22,
+          "url": "https://t.co/X22wZRU2Q0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2097606853425516731",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2097606824451264512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "别哭了女孩\n#天使与你同在 #恋爱心理分析 https://t.co/X22wZRU2Q0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2097606824451264512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HRwySxHaUAAOKiC.jpg",
+        "width": 1154
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2097606824451264512"
+          ]
+        },
+        "author_id": "1991711672684421121",
+        "conversation_id": "2097606853425516731",
+        "created_at": "2026-09-09T08:43:40.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-09T09:43:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2097606853425516731"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 6,
+              "tag": "天使与你同在"
+            },
+            {
+              "end": 21,
+              "start": 14,
+              "tag": "恋爱心理分析"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/X22wZRU2Q0",
+              "end": 45,
+              "expanded_url": "https://x.com/pearl0812lucky/status/2097606853425516731/photo/1",
+              "media_key": "3_2097606824451264512",
+              "start": 22,
+              "url": "https://t.co/X22wZRU2Q0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2097606853425516731",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2097606824451264512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "别哭了女孩\n#天使与你同在 #恋爱心理分析 https://t.co/X22wZRU2Q0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-21T03:34:11.000Z",
+        "description": "日记本撕下来的废纸存放地",
+        "id": "1991711672684421121",
+        "is_identity_verified": false,
+        "location": "欢迎打开我的文案收藏夹 （转载自微博、抖音、视频号、公众号）",
+        "most_recent_tweet_id": "2097606853425516731",
+        "name": "orange cat",
+        "pinned_tweet_id": "2009431887333486776",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991711672684421121/1778806929",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054568108795559936/kmrmtQc0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13332,
+          "following_count": 84,
+          "like_count": 9393,
+          "listed_count": 13,
+          "media_count": 204,
+          "tweet_count": 2315
+        },
+        "url": "",
+        "username": "pearl0812lucky",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

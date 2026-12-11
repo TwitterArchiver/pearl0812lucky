@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1991711672684421121",
+    "conversation_id": "2104816705645982009",
+    "created_at": "2026-09-29T06:13:02.000Z",
+    "display_text_range": [
+      0,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-29T07:13:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2104816705645982009"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2104816705645982009",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这个世界是个巨大的精神病院\n一事无成的男女睡了一觉\n之后就能成为伟大的父母\n穷了一辈子的老祖宗\n死了以后就能保佑你发大财\n两个情绪都控制不好的人\n在婚礼上发誓要包容对方一辈子\n躺在沙发上刷短视频的父母\n大声质问孩子为什么不能自律\n一年到头都不联系的亲戚朋友\n在饭桌上变成了最关心你命运的人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1991711672684421121",
+        "conversation_id": "2104816705645982009",
+        "created_at": "2026-09-29T06:13:02.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T07:13:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104816705645982009"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2104816705645982009",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这个世界是个巨大的精神病院\n一事无成的男女睡了一觉\n之后就能成为伟大的父母\n穷了一辈子的老祖宗\n死了以后就能保佑你发大财\n两个情绪都控制不好的人\n在婚礼上发誓要包容对方一辈子\n躺在沙发上刷短视频的父母\n大声质问孩子为什么不能自律\n一年到头都不联系的亲戚朋友\n在饭桌上变成了最关心你命运的人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-21T03:34:11.000Z",
+        "description": "日记本撕下来的废纸存放地",
+        "id": "1991711672684421121",
+        "is_identity_verified": false,
+        "location": "欢迎打开我的文案收藏夹 （转载自微博、抖音、视频号、公众号）",
+        "most_recent_tweet_id": "2104816705645982009",
+        "name": "orange cat",
+        "pinned_tweet_id": "2009431887333486776",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991711672684421121/1778806929",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054568108795559936/kmrmtQc0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14567,
+          "following_count": 81,
+          "like_count": 9452,
+          "listed_count": 18,
+          "media_count": 207,
+          "tweet_count": 2369
+        },
+        "url": "",
+        "username": "pearl0812lucky",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

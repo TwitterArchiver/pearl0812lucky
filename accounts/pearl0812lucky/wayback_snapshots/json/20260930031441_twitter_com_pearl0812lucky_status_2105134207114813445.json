@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2105134195123036160",
+        "3_2105134195026632704"
+      ]
+    },
+    "author_id": "1991711672684421121",
+    "conversation_id": "2105134207114813445",
+    "created_at": "2026-09-30T03:14:41.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-30T04:14:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2105134207114813445"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/BoUcMK2Phj",
+          "end": 31,
+          "expanded_url": "https://x.com/pearl0812lucky/status/2105134207114813445/photo/1",
+          "media_key": "3_2105134195123036160",
+          "start": 8,
+          "url": "https://t.co/BoUcMK2Phj"
+        },
+        {
+          "display_url": "pic.x.com/BoUcMK2Phj",
+          "end": 31,
+          "expanded_url": "https://x.com/pearl0812lucky/status/2105134207114813445/photo/1",
+          "media_key": "3_2105134195026632704",
+          "start": 8,
+          "url": "https://t.co/BoUcMK2Phj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2105134207114813445",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2105134195123036160"
+      },
+      {
+        "media_key": "3_2105134195026632704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我的台湾病起因 https://t.co/BoUcMK2Phj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2105134195123036160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTbwZaDWIAAM9yE.jpg",
+        "width": 1090
+      },
+      {
+        "height": 800,
+        "media_key": "3_2105134195026632704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTbwZZsXIAA3fnq.jpg",
+        "width": 800
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2105134195123036160",
+            "3_2105134195026632704"
+          ]
+        },
+        "author_id": "1991711672684421121",
+        "conversation_id": "2105134207114813445",
+        "created_at": "2026-09-30T03:14:41.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-30T04:14:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105134207114813445"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BoUcMK2Phj",
+              "end": 31,
+              "expanded_url": "https://x.com/pearl0812lucky/status/2105134207114813445/photo/1",
+              "media_key": "3_2105134195123036160",
+              "start": 8,
+              "url": "https://t.co/BoUcMK2Phj"
+            },
+            {
+              "display_url": "pic.x.com/BoUcMK2Phj",
+              "end": 31,
+              "expanded_url": "https://x.com/pearl0812lucky/status/2105134207114813445/photo/1",
+              "media_key": "3_2105134195026632704",
+              "start": 8,
+              "url": "https://t.co/BoUcMK2Phj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2105134207114813445",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2105134195123036160"
+          },
+          {
+            "media_key": "3_2105134195026632704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我的台湾病起因 https://t.co/BoUcMK2Phj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-21T03:34:11.000Z",
+        "description": "日记本撕下来的废纸存放地",
+        "id": "1991711672684421121",
+        "is_identity_verified": false,
+        "location": "欢迎打开我的文案收藏夹 （转载自微博、抖音、视频号、公众号）",
+        "most_recent_tweet_id": "2105134207114813445",
+        "name": "orange cat",
+        "pinned_tweet_id": "2009431887333486776",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991711672684421121/1778806929",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054568108795559936/kmrmtQc0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14636,
+          "following_count": 81,
+          "like_count": 9456,
+          "listed_count": 18,
+          "media_count": 208,
+          "tweet_count": 2372
+        },
+        "url": "",
+        "username": "pearl0812lucky",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

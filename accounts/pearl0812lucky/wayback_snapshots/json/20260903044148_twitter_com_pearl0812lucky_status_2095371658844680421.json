@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1991711672684421121",
+    "conversation_id": "2095371658844680421",
+    "created_at": "2026-09-03T04:41:48.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-03T05:41:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2095371658844680421"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2095371658844680421",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我们跑路型人格就是这样的\n不收钱也不收礼物\n甚至偶尔还会给对方花点小钱\n但是我会随时跑路\n每当我发现关系进入一段冷淡期的时候只要让我产生了一点点焦虑不安我就会准备跑路\n但我不会有任何愧疚感\n或者说心理负担\n因为我没有骗任何人的感情也没有骗人家的钱\n想跑路就随时跑路的感觉真的爽爆了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1991711672684421121",
+        "conversation_id": "2095371658844680421",
+        "created_at": "2026-09-03T04:41:48.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-03T05:41:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2095371658844680421"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2095371658844680421",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我们跑路型人格就是这样的\n不收钱也不收礼物\n甚至偶尔还会给对方花点小钱\n但是我会随时跑路\n每当我发现关系进入一段冷淡期的时候只要让我产生了一点点焦虑不安我就会准备跑路\n但我不会有任何愧疚感\n或者说心理负担\n因为我没有骗任何人的感情也没有骗人家的钱\n想跑路就随时跑路的感觉真的爽爆了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-21T03:34:11.000Z",
+        "description": "日记本撕下来的废纸存放地",
+        "id": "1991711672684421121",
+        "is_identity_verified": false,
+        "location": "欢迎打开我的文案收藏夹 （转载自微博、抖音、视频号、公众号）",
+        "most_recent_tweet_id": "2095371658844680421",
+        "name": "orange cat",
+        "pinned_tweet_id": "2009431887333486776",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991711672684421121/1778806929",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054568108795559936/kmrmtQc0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13115,
+          "following_count": 83,
+          "like_count": 9316,
+          "listed_count": 12,
+          "media_count": 202,
+          "tweet_count": 2285
+        },
+        "url": "",
+        "username": "pearl0812lucky",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1991711672684421121",
+    "conversation_id": "2096463604988117210",
+    "created_at": "2026-09-06T05:00:48.000Z",
+    "display_text_range": [
+      0,
+      144
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-06T06:00:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2096463604988117210"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2096463604988117210",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "很多时候命运都无法由自己决定 宇宙常常会给你送来很多相似的人试探你 这个条件更好噢 这个更有钱哦 这个身材更棒哦\n但是你会发现真心喜欢比以上种种都要重要一万倍\n因为感情的意义在于互相照见 只有当你真心喜欢欣赏一个人你才愿意看见她\n“金斧子不是我的 银斧子也不是我的那把普通的斧子才是我的”"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1991711672684421121",
+        "conversation_id": "2096463604988117210",
+        "created_at": "2026-09-06T05:00:48.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-06T06:00:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2096463604988117210"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2096463604988117210",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "很多时候命运都无法由自己决定 宇宙常常会给你送来很多相似的人试探你 这个条件更好噢 这个更有钱哦 这个身材更棒哦\n但是你会发现真心喜欢比以上种种都要重要一万倍\n因为感情的意义在于互相照见 只有当你真心喜欢欣赏一个人你才愿意看见她\n“金斧子不是我的 银斧子也不是我的那把普通的斧子才是我的”"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-21T03:34:11.000Z",
+        "description": "日记本撕下来的废纸存放地",
+        "id": "1991711672684421121",
+        "is_identity_verified": false,
+        "location": "欢迎打开我的文案收藏夹 （转载自微博、抖音、视频号、公众号）",
+        "most_recent_tweet_id": "2096463604988117210",
+        "name": "orange cat",
+        "pinned_tweet_id": "2009431887333486776",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991711672684421121/1778806929",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054568108795559936/kmrmtQc0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13207,
+          "following_count": 81,
+          "like_count": 9338,
+          "listed_count": 12,
+          "media_count": 202,
+          "tweet_count": 2291
+        },
+        "url": "",
+        "username": "pearl0812lucky",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

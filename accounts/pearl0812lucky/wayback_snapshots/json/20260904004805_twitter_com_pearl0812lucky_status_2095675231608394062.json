@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1991711672684421121",
+    "conversation_id": "2095675231608394062",
+    "created_at": "2026-09-04T00:48:05.000Z",
+    "display_text_range": [
+      0,
+      129
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-04T01:48:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2095675231608394062"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2095675231608394062",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "有时候真的很想恨一些伤害我的人，但是我每次说些伤人的话做些伤人的事的时候，我自就先愧疚了。我总能想到这个人柔软的地方，然后换位思考，觉得她也没有那么坏呀。有些感情太浓太重，像一团湿棉花堵在胸口，我舍不得 \n，好舍不得，好苦好累好难受，太痛了真的不想再纠缠了！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1991711672684421121",
+        "conversation_id": "2095675231608394062",
+        "created_at": "2026-09-04T00:48:05.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-04T01:48:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2095675231608394062"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2095675231608394062",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有时候真的很想恨一些伤害我的人，但是我每次说些伤人的话做些伤人的事的时候，我自就先愧疚了。我总能想到这个人柔软的地方，然后换位思考，觉得她也没有那么坏呀。有些感情太浓太重，像一团湿棉花堵在胸口，我舍不得 \n，好舍不得，好苦好累好难受，太痛了真的不想再纠缠了！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-21T03:34:11.000Z",
+        "description": "日记本撕下来的废纸存放地",
+        "id": "1991711672684421121",
+        "is_identity_verified": false,
+        "location": "欢迎打开我的文案收藏夹 （转载自微博、抖音、视频号、公众号）",
+        "most_recent_tweet_id": "2095675231608394062",
+        "name": "orange cat",
+        "pinned_tweet_id": "2009431887333486776",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991711672684421121/1778806929",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054568108795559936/kmrmtQc0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13184,
+          "following_count": 83,
+          "like_count": 9327,
+          "listed_count": 12,
+          "media_count": 202,
+          "tweet_count": 2287
+        },
+        "url": "",
+        "username": "pearl0812lucky",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

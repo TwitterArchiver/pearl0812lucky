@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1991711672684421121",
+    "conversation_id": "2104479922295074865",
+    "created_at": "2026-09-28T07:54:47.000Z",
+    "display_text_range": [
+      0,
+      160
+    ],
+    "edit_controls": {
+      "editable_until": "2026-09-28T08:54:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2104479922295074865"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2104479922295074865",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "分享一些恋爱中的常用语句\n1.你又怎么了？\n2.你什么意思？\n3.我错了行了吧。\n4.你很忙吗？为什么不回我消息？\n5.我不找你你就不找我？\n6.你说这话什么意思？\n7.是xx重要还是我重要？\n8.你刚才聊天的那个人是谁？\n9.把你手机给我看看\n10.你以前不是这样的\n11.没事，我没生气\n12.你忙你的吧\n13.行吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1991711672684421121",
+        "conversation_id": "2104479922295074865",
+        "created_at": "2026-09-28T07:54:47.000Z",
+        "display_text_range": [
+          0,
+          160
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T08:54:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104479922295074865"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2104479922295074865",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "分享一些恋爱中的常用语句\n1.你又怎么了？\n2.你什么意思？\n3.我错了行了吧。\n4.你很忙吗？为什么不回我消息？\n5.我不找你你就不找我？\n6.你说这话什么意思？\n7.是xx重要还是我重要？\n8.你刚才聊天的那个人是谁？\n9.把你手机给我看看\n10.你以前不是这样的\n11.没事，我没生气\n12.你忙你的吧\n13.行吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-21T03:34:11.000Z",
+        "description": "日记本撕下来的废纸存放地",
+        "id": "1991711672684421121",
+        "is_identity_verified": false,
+        "location": "欢迎打开我的文案收藏夹 （转载自微博、抖音、视频号、公众号）",
+        "most_recent_tweet_id": "2104479922295074865",
+        "name": "orange cat",
+        "pinned_tweet_id": "2009431887333486776",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991711672684421121/1778806929",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054568108795559936/kmrmtQc0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14489,
+          "following_count": 81,
+          "like_count": 9440,
+          "listed_count": 18,
+          "media_count": 207,
+          "tweet_count": 2364
+        },
+        "url": "",
+        "username": "pearl0812lucky",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

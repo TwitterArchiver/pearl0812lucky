@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1991711672684421121",
+    "conversation_id": "2106685466183442462",
+    "created_at": "2026-10-04T09:58:50.000Z",
+    "display_text_range": [
+      0,
+      132
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-04T10:58:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2106685466183442462"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2106685466183442462",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "你知道初恋是什么吗？\n就是在十几岁的时候拥有一片还没干的水泥地，表面松软，承重很差。这时候有只不太灵光的小狗路过，不小心把爪子崴到上头，你没来得及重新填平，于是往后这一生里，即使后来有许多人路过，你的路边也还是会留着那只最早的小小的、笨拙的爪印\n初恋就是这样的东西"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1991711672684421121",
+        "conversation_id": "2106685466183442462",
+        "created_at": "2026-10-04T09:58:50.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T10:58:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106685466183442462"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2106685466183442462",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你知道初恋是什么吗？\n就是在十几岁的时候拥有一片还没干的水泥地，表面松软，承重很差。这时候有只不太灵光的小狗路过，不小心把爪子崴到上头，你没来得及重新填平，于是往后这一生里，即使后来有许多人路过，你的路边也还是会留着那只最早的小小的、笨拙的爪印\n初恋就是这样的东西"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-21T03:34:11.000Z",
+        "description": "日记本撕下来的废纸存放地",
+        "id": "1991711672684421121",
+        "is_identity_verified": false,
+        "location": "欢迎打开我的文案收藏夹 （转载自微博、抖音、视频号、公众号）",
+        "most_recent_tweet_id": "2106685466183442462",
+        "name": "orange cat",
+        "pinned_tweet_id": "2009431887333486776",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991711672684421121/1778806929",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054568108795559936/kmrmtQc0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14886,
+          "following_count": 80,
+          "like_count": 9497,
+          "listed_count": 18,
+          "media_count": 208,
+          "tweet_count": 2386
+        },
+        "url": "",
+        "username": "pearl0812lucky",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
